@@ -1,0 +1,7 @@
+Lviv Kyiv 800 360 450
+Kyiv Odesa 900 420 550
+Lviv Odesa 2000 600 700
+Kyiv Dnipro 1000 300 400
+Dnipro Kharkiv 1200 180 250
+Lviv Ternopil 1400 120 150
+Ternopil Kyiv 1600 300 350
