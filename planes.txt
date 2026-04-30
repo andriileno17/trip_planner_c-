@@ -1,0 +1,14 @@
+Lviv Kyiv 1000 60 2000
+Kyiv Lviv 1800 60 2000
+Kyiv Odesa 1200 75 2500
+Odesa Kyiv 1500 75 2500
+Lviv Kharkiv 1400 90 3500
+Kharkiv Lviv 1800 90 3500
+Kharkiv Kyiv 1600 60 2200
+Kyiv Dnipro 1100 55 2800
+Dnipro Kyiv 1400 55 2800
+Odesa Lviv 1100 80 2600
+Zaporizhzhia Kyiv 900 65 2400
+Kyiv Zaporizhzhia 1700 65 2400
+Uzhhorod Kyiv 800 90 3000
+Kyiv Uzhhorod 1900 90 3000

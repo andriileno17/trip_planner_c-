@@ -4,3 +4,9 @@ Odesa 46.4825 30.7233
 Dnipro 48.4647 35.0462
 Kharkiv 50.0156 36.2315
 Ternopil 49.5535 25.5948
+Ivano-Frankivsk 48.9226 24.7111
+Uzhhorod 48.6208 22.2879
+Zaporizhzhia 47.8388 35.1396
+Poltava 49.5883 34.5514
+Vinnytsia 49.2331 28.4682
+Chernivtsi 48.2915 25.9345
